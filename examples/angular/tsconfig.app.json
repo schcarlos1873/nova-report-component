@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "types": [],
+    "paths": { "@nova-report/angular": ["./../../packages/angular/dist"] }
+  },
+  "angularCompilerOptions": { "strictTemplates": true, "strictInjectionParameters": true },
+  "files": ["src/main.ts"]
+}

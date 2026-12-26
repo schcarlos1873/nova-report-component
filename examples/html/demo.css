@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 0; padding: 16px 24px; background: #f1f5f9; color: #0f172a; }
+header { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between; margin-bottom: 12px; }
+h1 { font-size: 18px; width: 100%; margin: 0; }
+form { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; }
+label { display: flex; flex-direction: column; font-size: 12px; gap: 2px; }
+input, button { font: inherit; padding: 6px 8px; }
+.actions { display: flex; gap: 8px; }
+/* altura do visualizador definida pelo hospedeiro */
+nova-report-viewer { --nr-height: 70vh; }
+#log { font: 12px ui-monospace, monospace; max-height: 160px; overflow: auto; background: #fff; padding: 8px 8px 8px 32px; border: 1px solid #e2e8f0; }

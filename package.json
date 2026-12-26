@@ -1,0 +1,16 @@
+{
+  "name": "nova-report-component-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Visualizador embutível de relatórios do nova-report-server (Web Component + React + Angular)",
+  "workspaces": ["packages/core", "packages/react", "packages/angular", "examples/react", "examples/angular"],
+  "scripts": {
+    "build": "npm run build -w @nova-report/core && npm run build -w @nova-report/react && npm run build -w @nova-report/angular",
+    "test": "npm test -w @nova-report/core && npm test -w @nova-report/react",
+    "typecheck": "npm run typecheck -w @nova-report/core && npm run typecheck -w @nova-report/react",
+    "dev:html": "npm run build -w @nova-report/core && node examples/html/serve.mjs",
+    "dev:react": "npm run dev -w nova-report-example-react",
+    "dev:angular": "npm start -w nova-report-example-angular"
+  },
+  "engines": { "node": ">=20" }
+}

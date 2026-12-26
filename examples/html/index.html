@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>nova-report-component · HTML + JavaScript</title>
+    <link rel="stylesheet" href="./demo.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Sistema hospedeiro (HTML + JS)</h1>
+      <form id="setup">
+        <label>Servidor <input name="server" value="http://localhost:8080" required /></label>
+        <label>Usuário <input name="user" autocomplete="username" required /></label>
+        <label>Senha <input name="pass" type="password" autocomplete="current-password" required /></label>
+        <label>Relatório <input name="report" placeholder="Nome ou /Pasta/Nome" required /></label>
+        <button>Abrir</button>
+      </form>
+      <div class="actions">
+        <button id="print" type="button" disabled>Imprimir (API)</button>
+        <button id="pdf" type="button" disabled>Baixar PDF (API)</button>
+      </div>
+    </header>
+
+    <!-- O componente: atributos simples no HTML; getToken e parâmetros por propriedade (JS). -->
+    <nova-report-viewer id="viewer" locale="pt-BR" theme="auto"></nova-report-viewer>
+
+    <h2>Eventos</h2>
+    <ol id="log"></ol>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
